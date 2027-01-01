@@ -43,7 +43,7 @@ includeMaxTokens: false
 - 在 DSH 的 **Plugins → Add plugin** 选择本目录；或
 - 通过 `plugin_manager` 的 `install_bundle`，`target` 传本目录绝对路径。
 
-兼容运行版本声明：`engines.dsh` 为 `^0.4.0-rc.1`。
+不声明 `engines.dsh` 版本限制（开发与测试基于 DSH `0.4.0-rc.1`）。
 
 ## 开发与测试
 

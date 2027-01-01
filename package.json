@@ -4,9 +4,6 @@
   "private": true,
   "description": "One-click manual retry for failed turns that DSH does not offer native continuation for.",
   "type": "module",
-  "engines": {
-    "dsh": "^0.4.0-rc.1"
-  },
   "icon": "./icon.svg",
   "exports": {
     ".": "./index.js",

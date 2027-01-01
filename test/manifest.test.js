@@ -13,7 +13,8 @@ test('package manifest exports, files, icon, locales, and client entry are self-
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');
   assert.equal(pkg.dsh.client.platform, 'web');
   assert.equal(pkg.exports['./client'], './client.js');
-  assert.equal(pkg.engines.dsh, '^0.4.0-rc.1');
+  assert.equal(pkg.engines, undefined);
+  assert.equal(pkg.peerDependencies, undefined);
   assert.equal(pkg.dependencies, undefined);
 
   for (const target of Object.values(pkg.exports)) {
