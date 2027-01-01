@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M27.3 12.1A10.5 10.5 0 1 0 28.2 23" stroke="url(#retry-all-ring)" stroke-width="3" stroke-linecap="round" />
+  <path d="M23.6 6.7 28.5 12.4 21.3 13.5Z" fill="url(#retry-all-ring)" />
+  <path d="M18 14V20.2" stroke="url(#retry-all-mark)" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="18" cy="23.7" r="1.55" fill="url(#retry-all-mark)" />
+  <defs>
+    <linearGradient id="retry-all-ring" x1="10" y1="8" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6BB8F5" />
+      <stop offset="1" stop-color="#5666D9" />
+    </linearGradient>
+    <linearGradient id="retry-all-mark" x1="18" y1="14" x2="18" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2B866" />
+      <stop offset="1" stop-color="#D98A3A" />
+    </linearGradient>
+  </defs>
+</svg>

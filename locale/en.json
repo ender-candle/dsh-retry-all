@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Retry all failures",
+    "description": "Shows a Retry strip above the composer for failed turns without the built-in retry button, such as 401/403 authentication, quota, or invalid-request errors. Each click starts one continuation over committed history without inserting prompt text or clearing your draft. Built-in retry codes keep the native button while it is visible, and use this strip when a draft or attachment hides it. User cancellations, interruptions, subagent sessions, and max-token stops are off by default (configurable)."
+  }
+}
